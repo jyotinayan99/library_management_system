@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label":"Build solution","type":"process","command":"dotnet","args":["build","LibraryDesk.sln"],"group":{"kind":"build","isDefault":true},"problemMatcher":"$msCompile"},
+    {"label":"Run Library Desk","type":"process","command":"dotnet","args":["run","--project","src/Desktop"],"problemMatcher":"$msCompile"},
+    {"label":"Test SQLite workflows","type":"process","command":"dotnet","args":["run","--project","tests"],"group":"test","problemMatcher":"$msCompile"}
+  ]
+}
